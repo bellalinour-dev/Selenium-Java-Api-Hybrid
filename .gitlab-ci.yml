@@ -55,3 +55,5 @@ notifications:
 workflow:
   rules:
     - if: '$CI_COMMIT_BRANCH == "main"' # Allow execution only on the main branch
+
+      # trigger pipeline
